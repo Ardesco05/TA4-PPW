@@ -1,0 +1,260 @@
+:root {
+    --ulquiorra-dark: #2b2d42;
+    --ulquiorra-black: #0d0f1a;
+    --ulquiorra-green: #2d6a4f;
+    --ulquiorra-teal: #52b788;
+    --ulquiorra-light: #95d5b2;
+    --ulquiorra-cream: #d8e2dc;
+}
+
+body {
+    background: 
+    linear-gradient(135deg, rgba(13, 15, 26, 0.65) 0%, rgba(43, 45, 66, 0.55) 40%, rgba(45, 106, 79, 0.65) 100%),
+    url('bg-ulquiorra.png') center center / cover no-repeat fixed;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.espada-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Header Styles */
+.header-section {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.espada-sword {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 1rem;
+    animation: rotate 3s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.company-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--ulquiorra-light);
+    text-shadow: 2px 2px 8px rgba(82, 183, 136, 0.8);
+    margin-bottom: 0.5rem;
+}
+
+.company-subtitle {
+    color: var(--ulquiorra-teal);
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.espada-divider {
+    width: 100px;
+    height: 3px;
+    background: var(--ulquiorra-teal);
+    margin: 1rem auto;
+    box-shadow: 0 0 15px var(--ulquiorra-teal);
+}
+
+/* Card Styles */
+.espada-card {
+    background: rgba(43, 45, 66, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 2px solid rgba(82, 183, 136, 0.3);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.section-title {
+    color: var(--ulquiorra-light);
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Form Styles */
+.form-label {
+    color: var(--ulquiorra-teal);
+    font-weight: 600;
+}
+
+.form-control {
+    background: rgba(45, 106, 79, 0.2);
+    border: 1px solid rgba(82, 183, 136, 0.3);
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    background: rgba(45, 106, 79, 0.3);
+    border-color: var(--ulquiorra-teal);
+    color: #fff;
+    box-shadow: 0 0 15px rgba(82, 183, 136, 0.5);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Button Styles */
+.btn-espada {
+    background: linear-gradient(135deg, var(--ulquiorra-teal), var(--ulquiorra-light));
+    border: none;
+    color: var(--ulquiorra-black);
+    font-weight: bold;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(82, 183, 136, 0.4);
+}
+
+.btn-espada:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(82, 183, 136, 0.6);
+    color: var(--ulquiorra-black);
+}
+
+.btn-cancel {
+    background: rgba(149, 213, 178, 0.3);
+    border: 1px solid var(--ulquiorra-light);
+    color: #fff;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-cancel:hover {
+    background: rgba(149, 213, 178, 0.5);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-edit {
+    background: rgba(82, 183, 136, 0.8);
+    border: none;
+    color: var(--ulquiorra-black);
+    transition: all 0.3s;
+}
+
+.btn-edit:hover {
+    background: var(--ulquiorra-teal);
+    transform: scale(1.1);
+}
+
+.btn-delete {
+    background: rgba(149, 213, 178, 0.6);
+    border: none;
+    color: var(--ulquiorra-dark);
+    transition: all 0.3s;
+}
+
+.btn-delete:hover {
+    background: var(--ulquiorra-light);
+    transform: scale(1.1);
+}
+
+/* Table Styles */
+.espada-table {
+    color: #fff;
+}
+
+.espada-table thead {
+    background: rgba(45, 106, 79, 0.3);
+}
+
+.espada-table th {
+    border-color: rgba(82, 183, 136, 0.3);
+    color: var(--ulquiorra-light);
+    font-weight: 600;
+}
+
+.espada-table td {
+    border-color: rgba(82, 183, 136, 0.1);
+    vertical-align: middle;
+}
+
+.espada-table tbody tr {
+    transition: all 0.3s;
+}
+
+.espada-table tbody tr:hover {
+    background: rgba(45, 106, 79, 0.2);
+}
+
+.contact-name {
+    font-weight: 600;
+    color: var(--ulquiorra-teal);
+}
+
+/* Alert Styles */
+.espada-alert {
+    background: rgba(82, 183, 136, 0.2);
+    border: 2px solid rgba(82, 183, 136, 0.5);
+    color: #fff;
+    border-radius: 10px;
+}
+
+.espada-alert-error {
+    background: rgba(149, 213, 178, 0.2);
+    border: 2px solid var(--ulquiorra-light);
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.empty-state i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+/* Footer */
+.footer-section {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 2px solid rgba(82, 183, 136, 0.3);
+    color: var(--ulquiorra-cream);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .company-title {
+        font-size: 2rem;
+    }
+    
+    .company-subtitle {
+        font-size: 1rem;
+    }
+    
+    .espada-container {
+        padding: 1rem;
+    }
+    
+    .espada-card {
+        padding: 1rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
